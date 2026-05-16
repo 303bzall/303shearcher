@@ -1,0 +1,11 @@
+🚀 Étapes pour relancer ton site
+1) Ouvre le terminal (CMD ou PowerShell)
+2) Va dans ton projet
+cd "C:\Users\tg224\303shearcher"
+3) Relance le serveur
+npm run dev
+4) Ouvre le site
+
+Dans ton navigateur :
+
+http://localhost:5173/
